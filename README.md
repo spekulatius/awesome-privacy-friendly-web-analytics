@@ -23,6 +23,7 @@ Want to sponsor this project? [Contact me](https://peterthaleikis.com/contact).
 |[Plausible](https://plausible.io/)<br>([Demo](https://plausible.io/plausible.io), [Privacy Policy](https://plausible.io/privacy))|Commerical or Self-Hosted|[GitHub](https://github.com/plausible/analytics)|Unlimited websites. Hosted in the EU. GDPR, CCPA, and PECR compliant.|From $4/month (annual plan) for 10k views.|[Community](https://docs.plausible.io/community-integrations)|
 |[Fathom](https://usefathom.com/)<br>([Privacy Policy](https://usefathom.com/privacy))|Commerical|[GitHub](https://github.com/usefathom/fathom)|Unlimited websites and email reports. GDPR compliant (no cookie consent banner required).|From $14/month for 100k views.|[WordPress](https://github.com/usefathom/wordpress-plugin)|
 |[Simple Analytics](https://simpleanalytics.com/)<br>([Demo](https://simpleanalytics.com/simpleanalytics.com), [Privacy Policy](https://simpleanalytics.com/privacy))|Commerical|Not open-source|Unlimited websites. Servers in the Netherlands.|From $19/month for 100k views.|[Various](https://github.com/simpleanalytics/)|
+|[TrustAnalytics](https://www.trustcomponent.com/en/products/analytics)|Commercial (hosted)|Not open-source|EU-hosted, cookieless by default. Custom events and conversion goals.|Free for one website and 10,000 page views and custom events per month. [Paid plans](https://www.trustcomponent.com/en/products/analytics/pricing) from €14/month.|[JavaScript tracker and server API](https://docs.trustcomponent.com/analytics/)|
 
 
 ## Notes
