@@ -23,6 +23,7 @@ Want to sponsor this project? [Contact me](https://peterthaleikis.com/contact).
 |[Plausible](https://plausible.io/)<br>([Demo](https://plausible.io/plausible.io), [Privacy Policy](https://plausible.io/privacy))|Commerical or Self-Hosted|[GitHub](https://github.com/plausible/analytics)|Unlimited websites. Hosted in the EU. GDPR, CCPA, and PECR compliant.|From $4/month (annual plan) for 10k views.|[Community](https://docs.plausible.io/community-integrations)|
 |[Fathom](https://usefathom.com/)<br>([Privacy Policy](https://usefathom.com/privacy))|Commerical|[GitHub](https://github.com/usefathom/fathom)|Unlimited websites and email reports. GDPR compliant (no cookie consent banner required).|From $14/month for 100k views.|[WordPress](https://github.com/usefathom/wordpress-plugin)|
 |[Simple Analytics](https://simpleanalytics.com/)<br>([Demo](https://simpleanalytics.com/simpleanalytics.com), [Privacy Policy](https://simpleanalytics.com/privacy))|Commerical|Not open-source|Unlimited websites. Servers in the Netherlands.|From $19/month for 100k views.|[Various](https://github.com/simpleanalytics/)|
+|[Onsightor](https://onsightor.com/)<br>([Demo](https://onsightor.com/demo/), [Privacy Policy](https://onsightor.com/privacy))|Self-Hosted|Not open-source|No cookies, no IP addresses stored. Runs on PHP and SQLite, including shared hosting. Automatic backups.|Free for up to 5 websites. Cost depends on hosting.|[WordPress](https://onsightor.com/docs#wordpress)|
 
 
 ## Notes
