@@ -24,6 +24,7 @@ Want to sponsor this project? [Contact me](https://peterthaleikis.com/contact).
 |[Fathom](https://usefathom.com/)<br>([Privacy Policy](https://usefathom.com/privacy))|Commerical|[GitHub](https://github.com/usefathom/fathom)|Unlimited websites and email reports. GDPR compliant (no cookie consent banner required).|From $14/month for 100k views.|[WordPress](https://github.com/usefathom/wordpress-plugin)|
 |[Simple Analytics](https://simpleanalytics.com/)<br>([Demo](https://simpleanalytics.com/simpleanalytics.com), [Privacy Policy](https://simpleanalytics.com/privacy))|Commerical|Not open-source|Unlimited websites. Servers in the Netherlands.|From $19/month for 100k views.|[Various](https://github.com/simpleanalytics/)|
 
+|[DotRelay](https://dotrelay.app/)<br>([Privacy Policy](https://dotrelay.app/privacy), [Docs](https://docs.dotrelay.app))|Commercial|[GitHub](https://github.com/getdotrelay/tracker) (tracker)|1,836 B gzipped tracker. No cookies or localStorage. Server-side Meta CAPI and TikTok Events API relay, WhatsApp click tracking, and hosted MCP server for coding agents.|Free Hobby (1 site, 50k events/month); paid plans from $4/month.|[Script tag, npm, React, MCP](https://docs.dotrelay.app/docs/guides/agent-mcp-and-audit)|
 
 ## Notes
 
